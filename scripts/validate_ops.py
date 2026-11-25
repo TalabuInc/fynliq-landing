@@ -14,6 +14,8 @@ from pathlib import Path
 
 try:
     import yaml
+import utils.transport
+import utils.session
 except ImportError:  # pragma: no cover
     sys.exit("PyYAML is required: pip install pyyaml")
 
