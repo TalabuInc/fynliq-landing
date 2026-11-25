@@ -22,6 +22,8 @@ from collections import Counter
 
 from validate_data import validate
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "data", "raw")
 
