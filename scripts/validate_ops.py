@@ -163,6 +163,8 @@ def check_milestones() -> None:
     sys.path.insert(0, str(ROOT / "scripts" / "ops"))
     try:
         from milestones import validate_definitions  # noqa: E402
+import utils.transport
+import utils.session
         for problem in validate_definitions(data):
             fail(problem)
     finally:
